@@ -15,7 +15,7 @@ public class ContactSearch {
             System.out.println();
             System.out.println("Opciones:");
             System.out.println("  -d|--directorio <path>   Directorio donde buscar (por defecto: actual)");
-            System.out.println("  -t|--tipos <tipos>       Tipos de contacto a buscar (nombre, telefono, email, cargo, directores, gerentes, prensa, tecnicos)");
+            System.out.println("  -t|--tipos <tipos>       Tipos de contacto a buscar (nombre, telefono, email, cargo, directores, gerentes, prensa, tecnicos, departamento, ubicacion, area)");
             System.out.println("  -c|--company <nombre>    Filtrar por nombre de empresa");
             System.out.println("  -o|--output <archivo>    Archivo de salida JSON con los resultados");
             System.exit(1);
@@ -23,7 +23,7 @@ public class ContactSearch {
 
         String termino = args[0];
         String directorio = ".";
-        List<String> tipos = Arrays.asList("nombre", "telefono", "email", "cargo");
+        List<String> tipos = Arrays.asList("nombre", "telefono", "email", "cargo", "departamento", "ubicacion", "area");
         String company = null;
         String output = null;
 
@@ -170,6 +170,31 @@ public class ContactSearch {
                                         entry.put("contexto", extractContext(content, searchTerm, 100));
                                         results.get(ct).add(entry);
                                     }
+                                    break;
+                                case "departamento":
+                                    contentLower = content.toLowerCase();
+                                    if (contentLower.contains("departamento") || contentLower.contains("department"))
+                                        results.get(ct).add(new LinkedHashMap<>() {{
+                                            put("archivo", filename);
+                                            put("ruta", file.toAbsolutePath().toString());
+                                            put("contexto", extractContext(content, searchTerm, 100));
+                                        }});
+                                    break;
+                                case "ubicacion":
+                                    if (contentLower.contains("direccion") || contentLower.contains("address") || contentLower.contains("ubicacion") || contentLower.contains("location"))
+                                        results.get(ct).add(new LinkedHashMap<>() {{
+                                            put("archivo", filename);
+                                            put("ruta", file.toAbsolutePath().toString());
+                                            put("contexto", extractContext(content, searchTerm, 100));
+                                        }});
+                                    break;
+                                case "area":
+                                    if (contentLower.contains("area") || contentLower.contains("zone") || contentLower.contains("region") || contentLower.contains("zona"))
+                                        results.get(ct).add(new LinkedHashMap<>() {{
+                                            put("archivo", filename);
+                                            put("ruta", file.toAbsolutePath().toString());
+                                            put("contexto", extractContext(content, searchTerm, 100));
+                                        }});
                                     break;
                             }
                         }

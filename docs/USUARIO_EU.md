@@ -69,17 +69,20 @@ python3 src/contact_search.py "empresa" -t prenta_kontaktua
 6. **gerentak**: Gestionarien araberakoak bilatzen du
 7. **prenta_kontaktua**: Prenta eta menzogileen kontaktuak bilatzen du
 8. **tecnikoak**: Teknikotxak, ingenieriak edo IT personnelak bilatzen du
+9. **departamento**: Departamentok edo sezioak organisatuen txertatzea
+10. **ubicacion**: Helbidea, helbidea geograﬁgoki edo helbidea txertatea
+11. **area**: Area, zonia edo zOnal espesifikoak txertatea
 
 ## Adibideak Practikak
 
 ### Adibide 1: Empresa guztiren kontaktak bilatzeko
 ```bash
-python3 src/contact_search.py "Grupo Fuertes" -d . -t izena telefonia email cargo
+python3 src/contact_search.py "Grupo Fuertes" -d . -t izena telefonia email departamento
 ```
 
 ### Adibide 2: Barkatu diretoreak eta gerentak bilatzeko
 ```bash
-python3 src/contact_search.py "Grupo Fuertes" -t direktoreak gerentak
+python3 src/contact_search.py "Grupo Fuertes" -t direktoreak gerentak departamento
 ```
 
 ### Adibide 3: Emaitzak JSON fitxategian gordetzeko

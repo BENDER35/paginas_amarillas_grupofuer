@@ -55,7 +55,7 @@ python3 src/contact_search.py "company" -t press_contact
 |-----------|-------------|---------|
 | `termino` | Required search term | "Grupo Fuertes" |
 | `-d, --directory` | Directory to search | `-d /home/user/docs` |
-| `-t, --types` | Contact types to search | `-t name email` |
+| `-t, --types` | Contact types to search | `-t name email department` |
 | `-c, --company` | Filter by company name | `-c "Grupo Fuertes"` |
 | `-o, --output` | Save results to JSON file | `-o results.json` |
 
@@ -69,6 +69,9 @@ python3 src/contact_search.py "company" -t press_contact
 6. **managers**: Searches for managerial personnel
 7. **press_contact**: Searches for press and media contacts
 8. **technics**: Searches for technicians, engineers, or IT staff
+9. **department**: Searches for departments or sections within organizations
+10. **location**: Searches for geographical locations, addresses
+11. **area**: Searches for areas, zones, or specific regions
 
 ## Practical Examples
 

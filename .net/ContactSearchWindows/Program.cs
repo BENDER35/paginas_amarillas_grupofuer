@@ -16,7 +16,7 @@ class Program
             Console.WriteLine();
             Console.WriteLine("Opciones:");
             Console.WriteLine("  -d|--directorio <path>   Directorio donde buscar (por defecto: actual)");
-            Console.WriteLine("  -t|--tipos <tipos>       Tipos de contacto a buscar (nombre, telefono, email, cargo, directores, gerentes, prensa, tecnicos)");
+            Console.WriteLine("  -t|--tipos <tipos>       Tipos de contacto a buscar (nombre, telefono, email, cargo, directores, gerentes, prensa, tecnicos, departamento, ubicacion, area)");
             Console.WriteLine("  -c|--company <nombre>    Filtrar por nombre de empresa");
             Console.WriteLine("  -o|--output <archivo>    Archivo de salida JSON con los resultados");
             return;
@@ -24,7 +24,7 @@ class Program
 
         string termino = args[0];
         string? directorio = ".";
-        List<string>? tipos = new() { "nombre", "telefono", "email", "cargo" };
+        List<string>? tipos = new() { "nombre", "telefono", "email", "cargo", "departamento", "ubicacion", "area" };
         string? company = null;
         string? output = null;
 
@@ -172,6 +172,33 @@ class Program
                                     break;
                                 case "cargo":
                                     if (HasExecutiveTitle(content))
+                                        results[ct].Add(new Dictionary<string, object>
+                                        {
+                                            ["archivo"] = filename,
+                                            ["ruta"] = file,
+                                            ["contexto"] = ExtractContext(content, searchTerm)
+                                        });
+                                    break;
+                                case "departamento":
+                                    if (contentLower.Contains("departamento") || contentLower.Contains("department"))
+                                        results[ct].Add(new Dictionary<string, object>
+                                        {
+                                            ["archivo"] = filename,
+                                            ["ruta"] = file,
+                                            ["contexto"] = ExtractContext(content, searchTerm)
+                                        });
+                                    break;
+                                case "ubicacion":
+                                    if (contentLower.Contains("direccion") || contentLower.Contains("address") || contentLower.Contains("ubicacion") || contentLower.Contains("location"))
+                                        results[ct].Add(new Dictionary<string, object>
+                                        {
+                                            ["archivo"] = filename,
+                                            ["ruta"] = file,
+                                            ["contexto"] = ExtractContext(content, searchTerm)
+                                        });
+                                    break;
+                                case "area":
+                                    if (contentLower.Contains("area") || contentLower.Contains("zone") || contentLower.Contains("region") || contentLower.Contains("zona"))
                                         results[ct].Add(new Dictionary<string, object>
                                         {
                                             ["archivo"] = filename,

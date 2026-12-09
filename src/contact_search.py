@@ -28,7 +28,7 @@ def search_contacts(
         Diccionario con los resultados categorizados por tipo de contacto
     """
     if contact_types is None:
-        contact_types = ["nombre", "telefono", "email", "cargo"]
+        contact_types = ["nombre", "telefono", "email", "cargo", "departamento", "ubicacion", "area"]
 
     results = {ct: [] for ct in contact_types}
 
@@ -94,6 +94,36 @@ def search_contacts(
                                     {
                                         "archivo": filename,
                                         "ruta": filepath,
+                                        "ruta": filepath,
+                                        "contexto": extract_context(content, search_term),
+                                    }
+                                )
+                            elif ct == "departamento" and any(
+                                word in content_lower for word in ["departamento", "department", "sec", "area"]
+                            ):
+                                results["departamento"].append(
+                                    {
+                                        "archivo": filename,
+                                        "ruta": filepath,
+                                        "contexto": extract_context(content, search_term),
+                                    }
+                                )
+                            elif ct == "ubicacion" and any(
+                                word in content_lower for word in ["dirección", "address", "ubicacion", "location"]
+                            ):
+                                results["ubicacion"].append(
+                                    {
+                                        "archivo": filename,
+                                        "ruta": filepath,
+                                        "contexto": extract_context(content, search_term),
+                                    }
+                                )
+                            elif ct == "area" and any(
+                                word in content_lower for word in ["area", "zone", "region", "zona"]
+                            ):
+                                results["area"].append(
+                                    {
+                                        "archivo": filename,
                                         "ruta": filepath,
                                         "contexto": extract_context(content, search_term),
                                     }
@@ -274,7 +304,7 @@ def main():
         "-t",
         "--tipos",
         nargs="+",
-        choices=["nombre", "telefono", "email", "cargo", "directores", "gerentes", "prensa", "tecnicos"],
+        choices=["nombre", "telefono", "email", "cargo", "directores", "gerentes", "prensa", "tecnicos", "departamento", "ubicacion", "area"],
         default=["nombre", "telefono", "email", "cargo"],
         help="Tipos de contacto a buscar",
     )

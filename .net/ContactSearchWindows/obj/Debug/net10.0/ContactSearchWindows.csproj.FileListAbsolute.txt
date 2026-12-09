@@ -12,3 +12,4 @@
 /home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.pdb
 /home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.genruntimeconfig.cache
 /home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ref/ContactSearchWindows.dll
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.sourcelink.json

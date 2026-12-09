@@ -55,7 +55,7 @@ python3 src/contact_search.py "empresa" -t contacto_prensa
 |-----------|-------------|---------|
 | `termino` | Término de búsqueda obligatorio | "Grupo Fuertes" |
 | `-d, --directorio` | Directorio donde buscar | `-d /home/user/docs` |
-| `-t, --tipos` | Tipos de contacto a buscar | `-t nombre email` |
+| `-t, --tipos` | Tipos de contacto a buscar | `-t nombre email departamento` |
 | `-c, --company` | Filtrar por nombre de empresa | `-c "Grupo Fuertes"` |
 | `-o, --output` | Guardar resultados en archivo JSON | `-o resultados.json` |
 
@@ -69,6 +69,9 @@ python3 src/contact_search.py "empresa" -t contacto_prensa
 6. **gerentes**: Busca personas con rol de gerente
 7. **contacto_prensa**: Busca contactos de prensa y medios de comunicación
 8. **tecnicos**: Busca técnicos, ingenieros o personal de TI
+9. **departamento**: Busca departamentos o secciones dentro de organizaciones
+10. **ubicacion**: Busca direcciones, ubicaciones geográficas o direccións
+11. **area**: Busca áreas, zonas o regiones específicas
 
 ## Ejemplos Prácticos
 

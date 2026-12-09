@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ContactSearchWindows")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb31dbb56d01e89e39d10b403211a70e38ab9f76")]
 [assembly: System.Reflection.AssemblyProductAttribute("ContactSearchWindows")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ContactSearchWindows")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
