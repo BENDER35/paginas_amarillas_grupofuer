@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/bin/Debug/net10.0/ContactSearchWindows
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/bin/Debug/net10.0/ContactSearchWindows.deps.json
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/bin/Debug/net10.0/ContactSearchWindows.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/bin/Debug/net10.0/ContactSearchWindows.dll
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/bin/Debug/net10.0/ContactSearchWindows.pdb
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.dll
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/refint/ContactSearchWindows.dll
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.pdb
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ContactSearchWindows.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_grupofuer/.net/ContactSearchWindows/obj/Debug/net10.0/ref/ContactSearchWindows.dll
