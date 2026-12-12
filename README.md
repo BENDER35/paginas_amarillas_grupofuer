@@ -97,3 +97,20 @@ Los resultados se guardan en formato JSON con la estructura:
 
 ## Licence
 Propiedad de Grupo Fuertes. Para uso interno y de socios.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`.java`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/paginas-amarillas-grupofuer.cmd` / `windows/paginas-amarillas-grupofuer.ps1`, o el proyecto .NET: `.net/ContactSearchWindows/ContactSearchWindows.csproj` | `powershell -ExecutionPolicy Bypass -File windows\paginas-amarillas-grupofuer.ps1 --list` · `windows\paginas-amarillas-grupofuer.cmd` |
+| Android (APK) | `android/paginas-amarillas-grupofuer.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/paginas-amarillas-grupofuer.sh` | `bash termux/paginas-amarillas-grupofuer.sh --install` · `bash termux/paginas-amarillas-grupofuer.sh --list` · `bash termux/paginas-amarillas-grupofuer.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/paginas_amarillas_grupofuer · GitLab: https://gitlab.com/BENDER_5000/paginas_amarillas_grupofuer
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
